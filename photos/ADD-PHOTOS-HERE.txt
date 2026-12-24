@@ -1,0 +1,43 @@
+STILL TO ADD: YOUR 3 SELFIES
+Put them in this folder with exactly these names.
+
+selfie-1      You and Mumma           "From me, to my favourite traveller" (0:12)
+selfie-2      You and Mumma           same scene, second photo (0:12)
+selfie-3      Your best one together  final scene, the largest photo (0:55)
+
+.jpg, .jpeg, .png and .webp all work. iPhone .HEIC photos must be converted to JPG first.
+Portrait photos fit best (they are cropped to 4:5, keeping the centre).
+
+
+ALREADY ADDED
+phi-phi.jpg       Phi Phi islands      Island hopping (0:26)
+james-bond.jpg    James Bond Island    Island hopping (0:26)
+big-buddha.jpg    Big Buddha           Old Town and temples (0:33)
+wat-chalong.jpg   Wat Chalong temple   Old Town and temples (0:33)
+
+To use a different photo, replace the file and keep the same name.
+
+
+PHOTO CREDITS (Wikimedia Commons)
+These photos are free to use and share as long as the credit stays.
+The video shows it in small text at the very end. If you replace a photo, remove its name there.
+
+phi-phi.jpg
+  Photo by Diego Delso, CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Playa_Maya,_Ko_Phi_Phi,_Tailandia,_2013-08-19,_DD_13.JPG
+  Licence: https://creativecommons.org/licenses/by-sa/3.0
+
+james-bond.jpg
+  Photo by Diego Delso, CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Isla_Tapu,_Phuket,_Tailandia,_2013-08-20,_DD_36.JPG
+  Licence: https://creativecommons.org/licenses/by-sa/3.0
+
+big-buddha.jpg
+  Photo by Subhrajyoti07, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:The_Big_Buddha,_Phuket.jpg
+  Licence: https://creativecommons.org/licenses/by-sa/4.0
+
+wat-chalong.jpg
+  Photo by CEphoto, Uwe Aranas, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Phuket_Thailand_Wat-Chalong-01.jpg
+  Licence: https://creativecommons.org/licenses/by-sa/4.0
